@@ -1,0 +1,1 @@
+* Sometimes FF crashes with crash signature PK11_IsDisabled, crash might be related to ID-card usage. See also https://bugzilla.mozilla.org/show_bug.cgi?id=682839 and https://crash-stats.mozilla.com/report/list?signature=PK11_IsDisabled (IB-2563)
